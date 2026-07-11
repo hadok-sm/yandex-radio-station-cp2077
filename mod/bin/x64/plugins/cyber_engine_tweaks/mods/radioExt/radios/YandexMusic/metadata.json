@@ -1,0 +1,16 @@
+{
+    "displayName": "Yandex Music",
+    "fm": 87.5,
+    "volume": 1.0,
+    "icon": "default",
+    "customIcon": {
+        "useCustom": false,
+        "inkAtlasPath": "",
+        "inkAtlasPart": ""
+    },
+    "streamInfo": {
+        "isStream": true,
+        "streamURL": "http://127.0.0.1:8888/live.mp3"
+    },
+    "order": []
+}

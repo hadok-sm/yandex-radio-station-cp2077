@@ -1,0 +1,26 @@
+# Local tooling (not meant to be shared/tracked)
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output (regenerate via scripts/package-vortex.ps1)
+/dist/
+
+# Dev-time bridge runtime state - regenerated on every run, contains secrets (token.json)
+/state/
+
+# Runtime state written by the deployed mod at runtime - keep only the
+# placeholder that documents the folder for a fresh install/clone
+mod/bin/x64/plugins/cyber_engine_tweaks/mods/YandexMusicRadio/state/*
+!mod/bin/x64/plugins/cyber_engine_tweaks/mods/YandexMusicRadio/state/README.txt
+
+# Secrets
+.env
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db

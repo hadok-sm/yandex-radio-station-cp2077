@@ -1,0 +1,8 @@
+<fomod>
+    <Name>MSH Yandex Radio Station</Name>
+    <Version>0.1.0</Version>
+    <Description>Streams your Yandex Music "Wave" stations and playlists into Cyberpunk 2077 as a live in-game radio station, playable in vehicles and on the Pocket Radio via RadioExt. Lets you switch between waves and playlists, skip tracks forward and back, and pause/resume from in-game, with hotkey support and a HUD display for the current track.</Description>
+    <Groups>
+        <element>Audio</element>
+    </Groups>
+</fomod>
